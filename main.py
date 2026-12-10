@@ -8,7 +8,7 @@ keep. It is plain spoken on purpose -- warmth beats cleverness here.
 
 The letter is fixed text, so every run writes the same bytes: no clock,
 no randomness, no network. The gate wants 1 to 700 characters of UTF-8
-text; this letter is 690 characters.
+text; this letter is 696 characters.
 """
 
 import os
@@ -18,7 +18,7 @@ LETTER = """Hey,
 
 I heard about the $340 \u2014 the coin you'd never heard of, bought at 2 a.m. because the group chat was already up, worth $90 by morning. I know that sick feeling, refreshing the price like the numbers might change their mind.
 
-Here's what I wish someone had told me after my first one: you didn't really buy a coin. You bought a feeling \u2014 the fear of missing out \u2014 and feelings make terrible investment advice.
+Here's what I wish someone had told me after my first one: you didn't really buy a coin. You bought a feeling \u2014 the fear of missing out \u2014 and feelings are a terrible reason to buy anything.
 
 $340 stings, but it doesn't make you stupid. It makes you new. New people pay tuition; mine cost more than yours.
 
